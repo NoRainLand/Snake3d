@@ -1,0 +1,11 @@
+{
+  // 项目级设置：VSCode 打开本工作区时，默认终端自动切换到 Node 22.15.0
+  // （本机用 nvs 管理 Node 版本，Vite 8 需要 Node 22+）
+  "terminal.integrated.profiles.windows": {
+    "PowerShell (Node 22)": {
+      "source": "PowerShell",
+      "args": ["-NoExit", "-Command", "nvs use 22.15.0"]
+    }
+  },
+  "terminal.integrated.defaultProfile.windows": "PowerShell (Node 22)"
+}
